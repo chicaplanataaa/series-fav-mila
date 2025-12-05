@@ -1,0 +1,21 @@
+p{
+    color: sienna;
+    font-size: 20px;
+}
+p1{color: coral;}
+h1{
+    color: hotpink;
+    font-size: 34px;
+}
+ul{
+    color: hotpink;
+    font-size: 34px;
+}
+.alan
+{color: #ff0000;
+}
+#personaje
+{color: deeppink;font-size: 60px
+    }
+body {background-image: url(imagenes/fondoindex.jpg); background-size: cover;  
+    background-repeat: no-repeat; background-position: center;
